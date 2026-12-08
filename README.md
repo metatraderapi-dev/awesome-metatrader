@@ -61,6 +61,7 @@ MetaTrader is a trademark of MetaQuotes Ltd. This list is community-maintained a
 - [EA31337 Libre](https://github.com/EA31337/EA31337-Libre) - Free, open-source multi-strategy trading robot for MT4/MT5 (GPL-3.0).
 - [geraked/metatrader5](https://github.com/geraked/metatrader5) - Open-source MQL5 Expert Advisors with published backtest reports.
 - [Position Sizer](https://github.com/EarnForex/PositionSizer) - EA for MT4/MT5 that calculates position size from risk and can place the trade.
+- [MT5 Daily Loss Lock Lite](https://github.com/spectarfx/mt5-daily-loss-lock-lite) - Expert Advisor for MT5 that blocks new trades for the day once a set daily loss limit is reached (MIT).
 
 ## Backtesting and research
 
