@@ -101,6 +101,7 @@ Services that run the MetaTrader connection for you and expose it as an API. Lis
 - [MetaRPC](https://mrpc.pro/) - Cloud REST and gRPC APIs for MT4 and MT5 (also cTrader and TradeLocker).
 - [MetaTrader API (metatraderapi.net)](https://www.metatraderapi.net/) - Hosted REST and WebSocket API for MT4/MT5 accounts, with SDKs for [Python](https://github.com/metatraderapi-dev/metatraderapi-python), [Node.js](https://github.com/metatraderapi-dev/metatraderapi-node) and [Java](https://github.com/metatraderapi-dev/metatraderapi-java).
 - [MTsocketAPI](https://www.mtsocketapi.com/) - MT4/MT5 API usable as an Expert Advisor with REST and WebSockets or as a native SDK.
+- [TPcopier](https://tpcopier.com/mt5-api) - Cloud MT4/MT5 accounts with a REST API for positions, prices and orders, plus signed webhooks. [Examples in Python and Node.js](https://github.com/iamkazi2050/tpcopier-api-examples).
 
 ## Tutorials
 
